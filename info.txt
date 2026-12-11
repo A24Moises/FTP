@@ -1,0 +1,9 @@
+revisar en el servidor si esta dado de alta el vsftpd:
+    service vsftpd status -> service vsftpd start
+
+conecta:
+    ftp ftpserver
+
+    usuario y contraseña en el dockerfile del server
+
+me quede en la parte 6

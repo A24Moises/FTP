@@ -1,0 +1,34 @@
+services:
+  ftpserver:
+    build: ./docker/ftpserver
+    hostname: ftpserver
+    environment:
+      - FTP_USERS=${FTP_USERS}
+    volumes:
+      - ./ftpserver/vsftpd.conf:/etc/vsftpd.conf
+      - ./home:/home
+      - ./sauron:/sauron
+      - ./ftpserver/vsftpd.banner:/etc/vsftpd/vsftpd.banner
+      - ./ftpserver/vsftpd.chroot_list:/etc/vsftpd/vsftpd.chroot_list
+      - ./certificados:/certificados
+
+  cliente:
+    build: ./docker/cliente
+    hostname: cliente
+    working_dir: /datos
+    volumes:
+    - ./datos:/datos
+
+  cliente2:
+    build: ./docker/cliente
+    hostname: cliente2
+    working_dir: /datos
+    volumes:
+    - ./datos:/datos
+
+  cliente3:
+    build: ./docker/cliente
+    hostname: cliente3
+    working_dir: /datos
+    volumes:
+    - ./datos:/datos

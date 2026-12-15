@@ -1,0 +1,3 @@
+Ficheiro de texto de exemplo.
+Liña 2: proba de transferencia FTP en modo ASCII.
+Liña 3: fin.
